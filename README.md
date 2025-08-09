@@ -25,7 +25,6 @@ Welcome to **Quirky Chatbot** — a simple yet personality-packed Python chatbot
 - 🕵️‍♂️ Mood-based responses with a touch of wit  
 - 🤝 Interactive conversation flow using `input()`  
 - 🧪 Easy to customize and expand with new features  
-
 ---
 
 ## 🚀 Getting Started
@@ -44,3 +43,4 @@ git clone https://github.com/your-username/quirky-chatbot.git
 
 ## OUTPUT
 
+<img width="1920" height="1020" alt="Image" src="https://github.com/user-attachments/assets/ea562463-7cf6-4fd5-ab81-f61913b08c82" />
